@@ -42,6 +42,7 @@
 ## 🧪 Proof of Work
 
 <p align="center">
+  <a href="https://github.com/gayashan-indrasankha/TrafficTwin-AI"><img src="assets/projects/traffictwin-ai.webp" alt="TrafficTwin AI: university group project that simulates road closures, forecasts traffic for the next hour and counts vehicles in recorded video. The animation shows a road being closed on a phone and vehicles being detected and counted in a recorded clip." width="99%" /></a>
   <a href="https://github.com/gayashan-indrasankha/llm-eval-framework"><img src="assets/projects/llm-eval-framework.svg" alt="LLM Eval Framework: Benchmarks Claude against Microsoft Copilot on GRC policy questions, with deterministic prompts and a six-dimension rubric." width="49%" /></a>
   <a href="https://github.com/gayashan-indrasankha/grc-risk-monitor"><img src="assets/projects/grc-risk-monitor.svg" alt="GRC Risk Monitor: Turns business policies into SQL control rules, a Power BI dashboard and automated alerts, with 28 recorded tests." width="49%" /></a>
   <a href="https://github.com/gayashan-indrasankha/AI-Driven-Skill-to-Career-Pathway-Predictor"><img src="assets/projects/skill-to-career.svg" alt="Skill-to-Career Predictor: Matches student skills to Sri Lanka-relevant career paths using weighted scoring and market signals." width="49%" /></a>
